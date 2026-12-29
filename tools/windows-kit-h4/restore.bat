@@ -66,7 +66,7 @@ if errorlevel 1 (
   echo   To try again: unplug the H4, switch it off, put it back in update
   echo   mode and run restore.bat once more. If it stops partway again, plug
   echo   the H4 in through a USB hub, or use another USB port and cable.
-  echo   Help: https://github.com/HamRadioDude/NanoVNA-DipStick/issues
+  echo   Help: https://github.com/ekspaj/NanoVNA-DipStick-PL/issues
   goto :end
 )
 echo.

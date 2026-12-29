@@ -69,7 +69,7 @@ install.bat (or restore.bat) again. There is still no warranty.
 
 The same steps done by hand are in the README, under Install:
   https://github.com/HamRadioDude/NanoVNA-DipStick#install
-Help: open an issue at https://github.com/HamRadioDude/NanoVNA-DipStick/issues
+Help: open an issue at https://github.com/ekspaj/NanoVNA-DipStick-PL/issues
 with your hardware version and what the window said.
 
 

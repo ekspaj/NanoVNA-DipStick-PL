@@ -348,7 +348,7 @@ echo       USB 2.0 one if it has any^) and another, shorter cable.
 :help
 echo.
 echo   Need help? Open an issue at
-echo     https://github.com/HamRadioDude/NanoVNA-DipStick/issues
+echo     https://github.com/ekspaj/NanoVNA-DipStick-PL/issues
 echo   with your hardware version and the text above (copy and paste it).
 
 :end
